@@ -1,7 +1,7 @@
 Welcome to the project-alnus wiki!
 
 # Tools and Tech stack
- - UI Design and Prototyping: Figma - https://www.figma.com/design/f1akbAwPNgtvPDkbzwWW0G/Project-Alnus?node-id=0-1&m=dev&t=6u6kzcE0Pa60cNWe-1
+ - UI Design and Prototyping: [Figma](https://www.figma.com/design/f1akbAwPNgtvPDkbzwWW0G/Project-Alnus?node-id=0-1&m=dev&t=6u6kzcE0Pa60cNWe-1)
  - Backend: Kotlin
  - Front-end: Kotlin composers
  - DB: SQLite
