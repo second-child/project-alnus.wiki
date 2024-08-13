@@ -39,3 +39,4 @@
 4. Git checkout the branch you want to use
     - `git fetch origin`
     - `git checkout 15-sign-up-screen`
+5. Done, you can now play around your branch without affecting the main branches. Commit to your hearts content.
