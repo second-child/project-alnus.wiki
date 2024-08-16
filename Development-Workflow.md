@@ -48,7 +48,7 @@
     - `git add <specific file>` OR
     - `git add .` -> This will add all files on the current directory
 3. You can add files whenever you want before you are ready to commit, when you're ready to commit execute the following commands.
-    - `git commit -m "<Enter commit message here>"
+    - `git commit -m "<branch name> - <Enter commit message here>"
     - Some commit message good practice, short and sweet, should be past tense, and refers to the changes on the files
 4. Push your changes to the remote branch
     - `git push`
